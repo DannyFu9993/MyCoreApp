@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|c:\\users\\admin3\\source\\repos\\mycoreapp\\mycoreapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|solutionrelative:mycoreapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|c:\\users\\admin3\\source\\repos\\mycoreapp\\mycoreapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|solutionrelative:mycoreapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|c:\\users\\admin3\\source\\repos\\mycoreapp\\mycoreapp\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|solutionrelative:mycoreapp\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|c:\\users\\admin3\\source\\repos\\mycoreapp\\mycoreapp\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|solutionrelative:mycoreapp\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|c:\\users\\admin3\\source\\repos\\mycoreapp\\mycoreapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48C4E346-18E2-4291-BF8B-B1987DCE30E4}|MyCoreApp\\MyCoreApp.csproj|solutionrelative:mycoreapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "MyCoreApp\\Pages\\Privacy.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "MyCoreApp\\Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:51:30.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MyCoreApp\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "MyCoreApp\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-06T23:51:27.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MyCoreApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\appsettings.Development.json",
+              "RelativeToolTip": "MyCoreApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-06T23:50:09.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "MyCoreApp\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "MyCoreApp\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:49:44.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyCoreApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "MyCoreApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-06T23:49:34.343Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
