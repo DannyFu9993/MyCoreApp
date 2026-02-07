@@ -30,12 +30,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -46,8 +42,7 @@
               "RelativeToolTip": "MyCoreApp\\Pages\\Privacy.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T23:51:30.788Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T23:51:30.788Z"
             },
             {
               "$type": "Document",
@@ -59,8 +54,7 @@
               "RelativeToolTip": "MyCoreApp\\Pages\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-06T23:51:27.925Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T23:51:27.925Z"
             },
             {
               "$type": "Document",
@@ -72,8 +66,7 @@
               "RelativeToolTip": "MyCoreApp\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-06T23:50:09.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T23:50:09.336Z"
             },
             {
               "$type": "Document",
@@ -85,8 +78,7 @@
               "RelativeToolTip": "MyCoreApp\\Pages\\Index.cshtml.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T23:49:44.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T23:49:44.506Z"
             },
             {
               "$type": "Document",
@@ -96,10 +88,14 @@
               "RelativeDocumentMoniker": "MyCoreApp\\Pages\\Index.cshtml",
               "ToolTip": "C:\\Users\\Admin3\\source\\repos\\MyCoreApp\\MyCoreApp\\Pages\\Index.cshtml",
               "RelativeToolTip": "MyCoreApp\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-06T23:49:34.343Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
